@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexc\\Desktop\\month1_c_plus_plus\\claude project 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25E7B801-8058-4955-A3B4-B65E5F149DF0}|claude project 1\\claude project 1.vcxproj|C:\\Users\\alexc\\Desktop\\month1_c_plus_plus\\claude project 1\\claude project 1\\claude project 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25E7B801-8058-4955-A3B4-B65E5F149DF0}|claude project 1\\claude project 1.vcxproj|solutionrelative:claude project 1\\claude project 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "claude project 1.cpp",
+              "DocumentMoniker": "C:\\Users\\alexc\\Desktop\\month1_c_plus_plus\\claude project 1\\claude project 1\\claude project 1.cpp",
+              "RelativeDocumentMoniker": "claude project 1\\claude project 1.cpp",
+              "ToolTip": "C:\\Users\\alexc\\Desktop\\month1_c_plus_plus\\claude project 1\\claude project 1\\claude project 1.cpp",
+              "RelativeToolTip": "claude project 1\\claude project 1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-01T22:53:45.432Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
